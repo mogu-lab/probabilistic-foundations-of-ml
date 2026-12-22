@@ -1,5 +1,5 @@
 build:
-	HOST=127.0.0.1 PYTHONWARNINGS="ignore:IProgress not found" jupyter-book build --html --execute --strict
+	HOST=127.0.0.1 TQDM_DISABLE=1 PYTHONWARNINGS="ignore:IProgress not found,ignore::FutureWarning" jupyter-book build --html --execute --strict
 
 plots:
 	python static_plots.py
