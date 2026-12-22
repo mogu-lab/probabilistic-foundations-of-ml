@@ -1,3 +1,6 @@
+---
+numbering: false
+---
 # Probabilistic Foundations of ML
 
 ```{admonition} Update

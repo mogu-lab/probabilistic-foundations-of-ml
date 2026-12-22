@@ -12,12 +12,21 @@ Probabilistic Foundations of Machine Learning (c) 2024 by [Yaniv Yacoby](https:/
 
 2. Create the environment:
    ```
-   mm create -n book -c conda-forge python=3.10 -y
+   mm create -n book -c conda-forge python=3.14 -y
    pip install -r requirements.txt
    ```
 3. Activate environment: `mm activate book` or run `pip install -U "jax[cpu]" numpyro chex scikit-learn pandas numpy matplotlib dill dominate pyyaml markdown Pillow jupyterlab jupyter-book sphinx-new-tab-link sphinx-proof tqdm ipdb IProgress -c https://tk.deepnote.com/constraints3.10.txt`
 
 **Note:** Only install packages with `pip`. Micromamba seems to store the local paths on the machine.
+
+
+## Building the Book
+
+The book uses [Jupyter Book 2](https://jupyterbook.org), configured in `myst.yml`. It requires Node.js 22 or newer.
+
+* `make build` runs all notebooks and writes the site to `_build/html`. It fails if any notebook crashes.
+* `make serve` starts a live preview.
+* When adding a page, add it to `toc` in `myst.yml`.
 
 
 ## Embedding Canva Figures

@@ -1,5 +1,5 @@
 build:
-	python render_schedule.py > schedule.md && jupyter-book build --all .
+	HOST=127.0.0.1 PYTHONWARNINGS="ignore:IProgress not found" jupyter-book build --html --execute --strict
 
 plots:
 	python static_plots.py
@@ -13,5 +13,5 @@ env:
 docker:
 	docker build . --platform linux/amd64 -t yanivyacoby/wellesley-cs345
 
-style:
-	jupyter-book config sphinx .
+serve:
+	jupyter-book start --execute
