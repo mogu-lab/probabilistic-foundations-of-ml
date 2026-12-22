@@ -110,7 +110,7 @@ def animate_gradient_descent(
             break
 
     anim = ArtistAnimation(fig, images) 
-    anim.save(name, writer='imagemagic', fps=fps)
+    anim.save(name, writer='pillow', fps=fps)
 
 
 def all_gradient_descent_plots():
@@ -205,11 +205,11 @@ def plot_invariance_of_argmax_under_log():
 
     plt.plot(x, y, label=r'$f(x) = -x^2 + 1$')
     plt.plot(x, jnp.log(y), label=r'$\log f(x)$')
-    plt.axvline(x=0.0, label='argmax of $f(x)$ and $\log f(x)$', c='black', ls='--')
+    plt.axvline(x=0.0, label=r'argmax of $f(x)$ and $\log f(x)$', c='black', ls='--')
 
     plt.xlabel('$x$')
     plt.ylabel('$y$')
-    plt.title('argmax is invariant to $\log$')
+    plt.title(r'argmax is invariant to $\log$')
     plt.legend(loc='lower right')
     plt.tight_layout()
     plt.savefig(os.path.join(OUTPUT_DIR, 'invariance_of_argmax_to_log.png'))
