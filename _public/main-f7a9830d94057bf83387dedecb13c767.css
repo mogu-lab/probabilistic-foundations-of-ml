@@ -335,8 +335,8 @@ footer.footer > :first-child {
 }
 
 
-/* Wide screens: no top bar. The search box sits above the sidebar, and the light/dark
-   button in a narrow strip to the right of the text. */
+/* Wide screens: no top bar. The search box and the light/dark button sit side by side
+   above the sidebar. */
 @media (min-width: 1280px) {
     .myst-top-nav {
         position: fixed;
@@ -345,8 +345,7 @@ footer.footer > :first-child {
         /* The theme's own page columns, so that everything lines up */
         grid-template-columns:
             0.25rem 1fr [search-start] 3rem minmax(4rem, 9rem) 3rem [search-end]
-            1rem repeat(6, minmax(8ch, 10ch)) 1rem 3rem minmax(5rem, 13rem)
-            [button-start] 3rem [button-end] 1fr 0.25rem;
+            1rem repeat(6, minmax(8ch, 10ch)) 1rem 3rem minmax(5rem, 13rem) 3rem 1fr 0.25rem;
         column-gap: 0.75rem;
         padding: 1rem 0 0;
         background: none;
@@ -369,13 +368,13 @@ footer.footer > :first-child {
     .myst-search-bar {
         grid-column: search;
         grid-row: 1;
-        width: 100%;
+        width: calc(100% - 2.5rem);
         aspect-ratio: auto;
         pointer-events: auto;
     }
 
     .myst-theme-button {
-        grid-column: button;
+        grid-column: search;
         grid-row: 1;
         justify-self: end;
         margin: 0;
@@ -387,12 +386,18 @@ footer.footer > :first-child {
     }
 }
 
+/* The narrowest sidebar has no room for the "CTRL K" hint (the shortcut still works) */
+@media (min-width: 1280px) and (max-width: 1439px) {
+    .myst-search-bar > :last-child {
+        display: none;
+    }
+}
+
 @media (min-width: 1536px) {
     .myst-top-nav {
         grid-template-columns:
             0.5rem 1fr [search-start] 3rem minmax(4rem, 9rem) 3rem [search-end]
-            1rem repeat(6, minmax(8ch, 10ch)) 1rem 3rem minmax(5rem, 13rem)
-            [button-start] 3rem [button-end] 1fr 0.5rem;
+            1rem repeat(6, minmax(8ch, 10ch)) 1rem 3rem minmax(5rem, 13rem) 3rem 1fr 0.5rem;
         column-gap: 1rem;
     }
 }
@@ -406,13 +411,6 @@ footer.footer > :first-child {
     }
 }
 
-@media (min-width: 1280px) {
-    article.content > *,
-    footer.footer > * {
-        grid-column: body-start / page-inset-end;
-    }
-}
-
 /* ... but keep plots, figures and Canva embeds at a sensible size */
 article.content :is(.myst-jp-nb-block, figure) img {
     max-width: min(100%, 48rem);
@@ -423,7 +421,25 @@ article.content :is(.myst-jp-nb-block, figure) img {
 }
 
 
-/* Footer logo: the theme limits images inside paragraphs to the height of a line */
+/* Footer logo: on the same row as the license text, at the far right, as tall as a line */
+footer.footer > * {
+    grid-row: 1;
+    margin-bottom: 0;
+    line-height: 1.75rem;
+}
+
+footer.footer > :first-child {
+    padding-right: 4rem;
+}
+
+footer.footer > :last-child {
+    justify-self: end;
+    padding-top: calc(1.5rem + 1px);
+}
+
 footer.footer p > img {
+    width: auto !important;
+    height: 1.75rem;
     max-height: none;
+    vertical-align: top;
 }
