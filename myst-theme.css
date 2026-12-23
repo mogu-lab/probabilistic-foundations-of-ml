@@ -264,7 +264,7 @@ html:not(.dark) .myst-code {
 }
 
 /* The small logo in the top bar is only needed when the sidebar is hidden */
-@media (min-width: 1280px) {
+@media (min-width: 1024px) {
     .myst-home-link {
         display: none;
     }
@@ -342,7 +342,7 @@ footer.footer > :first-child {
 }
 
 /* The theme shortens the sidebar when the footer comes into view; keep it full height */
-@media (min-width: 1280px) {
+@media (min-width: 1024px) {
     .myst-primary-sidebar,
     .myst-primary-sidebar-pointer {
         height: calc(100vh - 4.5rem) !important;
@@ -353,7 +353,7 @@ footer.footer > :first-child {
 
 /* Wide screens: no top bar. The search box and the light/dark button sit side by side
    above the sidebar. */
-@media (min-width: 1280px) {
+@media (min-width: 1024px) {
     .myst-top-nav {
         position: fixed;
         display: grid;
@@ -403,7 +403,7 @@ footer.footer > :first-child {
 }
 
 /* The narrowest sidebar has no room for the "CTRL K" hint (the shortcut still works) */
-@media (min-width: 1280px) and (max-width: 1439px) {
+@media (min-width: 1024px) and (max-width: 1439px) {
     .myst-search-bar > :last-child {
         display: none;
     }
@@ -419,29 +419,51 @@ footer.footer > :first-child {
 }
 
 
-/* While the burger menu shows: the same centered text column as on narrower windows */
-@media (min-width: 1024px) and (max-width: 1279px) {
-    article.content > *,
-    footer.footer > * {
-        grid-column: 1 / -1;
-        justify-self: center;
-        width: 100%;
-        max-width: 699px;
-    }
-
-    /* the footer logo stays at the right edge of that column */
-    footer.footer > :last-child {
-        width: auto;
-        margin-right: calc((100% - 699px) / 2);
-    }
-}
-
-/* Once the contents are on the left: let the text and the footer use the space of the
-   right-hand panel */
-@media (min-width: 1280px) {
+/* Let the text and the footer use the space of the right-hand panel */
+@media (min-width: 1024px) {
     article.content > *,
     footer.footer > * {
         grid-column: body-start / page-end;
+    }
+}
+
+/* The theme swaps the contents on the left for the burger menu below 1280px. Keep the
+   contents down to 1024px, using simpler page columns than the theme's. */
+@media (min-width: 1024px) and (max-width: 1279px) {
+    .myst-top-nav,
+    .myst-primary-sidebar.myst-primary-sidebar,
+    article.content,
+    footer.footer {
+        display: grid;
+        grid-template-columns:
+            [screen-start] 1rem [search-start] 14rem [search-end] 1.5rem
+            [body-start] minmax(0, 1fr) [page-end] 1.5rem [screen-end];
+        column-gap: 0;
+    }
+
+    /* a long formula in the text should not make the whole page scroll sideways */
+    article.content {
+        overflow-x: clip;
+    }
+
+    .myst-primary-sidebar.myst-primary-sidebar {
+        top: 4.5rem !important;
+        width: 100%;
+        max-width: none;
+        background: none;
+        box-shadow: none;
+        pointer-events: none;
+    }
+
+    .myst-primary-sidebar > .myst-primary-sidebar-pointer {
+        display: flex;
+        grid-column: search;
+        pointer-events: auto;
+    }
+
+    .myst-primary-sidebar-pointer > :not(.myst-primary-sidebar-nav),
+    .myst-primary-sidebar-nav > * {
+        margin-left: 0;
     }
 }
 
