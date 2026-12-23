@@ -147,7 +147,7 @@ def sample_predictive(model, key, posterior_samples, *args, **kwargs):
     predictive = numpyro.infer.util.Predictive(
         model, 
         posterior_samples=posterior_samples,
-        exclude_deterministic=True,
+        condition_deterministic=False,
     )
     
     return predictive(key, *args, **kwargs)
