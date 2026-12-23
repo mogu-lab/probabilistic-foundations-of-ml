@@ -277,6 +277,14 @@ def _discrete_lvm_log_joint(model, params, key, args, kwargs):
             if site['type'] != 'sample':
                 continue
 
+            expected, actual = site['fn'].shape(), jnp.shape(site['value'])
+            if expected != actual:
+                raise ValueError(
+                    f'The distribution of "{site_name}" has shape {expected}, but its value has '
+                    f'shape {actual}. Check the shape of your data, and make sure you are not '
+                    'using .to_event(1) with a D.MultivariateNormal.'
+                )
+
             log_prob = site['fn'].log_prob(site['value'])
             if log_prob.shape != z['value'].shape:
                 raise ValueError(
