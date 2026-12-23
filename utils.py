@@ -150,12 +150,11 @@ def plot_classifier_of_control_vs_age_and_dose(
 def load_all_regression_models_of_comfort_vs_intensity(deepnote=True):
     '''
     Loads the models for the model selection unit.
-    If the models are to be used within DeepNote, set the flag to True.
+    The same models work in the book and in DeepNote; the `deepnote` flag no longer does
+    anything, and is only here so that existing notebooks keep working.
     '''
-    prefix = 'dp_' if deepnote else ''
-    
     models = []
-    for fname in sorted(glob.glob(f'data/{prefix}regression_model_eval_metrics_*.dill')):
+    for fname in sorted(glob.glob('data/regression_model_eval_metrics_*.dill')):
         models.append(pfml.load_trained_numpyro_model(fname))
 
     return models
