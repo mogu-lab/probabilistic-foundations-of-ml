@@ -244,27 +244,96 @@ def mle_continuous_lvm(model, optimizer, key, num_steps, *args, **kwargs):
     return result
 
 
-'''
-# IGNORE!
-def mle_discrete_lvm(model, optimizer, key, num_steps, *args, latent_variables=[], **kwargs):
-    key_init, key_opt = jrandom.split(key, 2)
-    
-    global_model = H.block(
-        H.seed(
-            F.config_enumerate(model), 
-            key_init,
-        ), 
-        hide=latent_variables,
-    )
+def _discrete_lvm_log_joint(model, params, key, args, kwargs):
+    '''
+    Internal helper: computes log p(x_n, z_n = k) for every observation n, and every value k 
+    in the support of the discrete latent variable. Returns an array of shape (K, N).
+    '''
 
-    global_guide = numpyro.infer.autoguide.AutoDelta(global_model)
-        
-    svi = numpyro.infer.SVI(
-        global_model, global_guide, optimizer, loss=numpyro.infer.TraceEnum_ELBO(),
-        )
+    model = H.substitute(H.seed(model, key), data=params)
+    trace = H.trace(model).get_trace(*args, **kwargs)
+    latent = [k for k, v in trace.items() if v['type'] == 'sample' and not v['is_observed']]
     
-        svi_result = svi.run(key_opt, num_steps, *args, **kwargs)
-        print('Done.')
+    if len(latent) != 1 or not trace[latent[0]]['fn'].support.is_discrete:
+        raise ValueError(
+            'Your model must have exactly one latent variable, and it must be discrete. '
+            f'The variables in your model without observations are: {latent}. '
+            'Did you forget to pass in the observed data?'
+        )
+
+    name = latent[0]
+    z = trace[name]
+    if z['value'].ndim != 1:
+        raise ValueError(
+            f'"{name}" must have one value per observation. Did you sample it inside of a plate?'
+        )
+
+    def log_joint(k):
+        # Set the latent variable of every observation to k
+        model_k = H.substitute(model, data={name: jnp.full_like(z['value'], k)})
+        
+        total = 0.0
+        for site_name, site in H.trace(model_k).get_trace(*args, **kwargs).items():
+            if site['type'] != 'sample':
+                continue
+
+            log_prob = site['fn'].log_prob(site['value'])
+            if log_prob.shape != z['value'].shape:
+                raise ValueError(
+                    f'"{site_name}" must have one log-probability per observation, '
+                    f'but its log-probability has shape {log_prob.shape}.'
+                )
+                
+            total = total + log_prob
+            
+        return total
+
+    support = z['fn'].enumerate_support(expand=False).reshape(-1)
+    return jax.vmap(log_joint)(support)
+
+
+class _DiscreteLVMLoss(numpyro.infer.elbo.ELBO):
+    '''
+    Internal helper: the negative log-likelihood, with the discrete latent variable summed out 
+    using the law of total probability.
+    '''
+
+    def loss(self, key, params, model, guide, *args, **kwargs):
+        log_joint = _discrete_lvm_log_joint(model, params, key, args, kwargs)
+        return -jnp.sum(jax.nn.logsumexp(log_joint, axis=0))
+
+    def loss_with_mutable_state(self, key, params, model, guide, *args, **kwargs):
+        loss = self.loss(key, params, model, guide, *args, **kwargs)
+        return dict(loss=loss, mutable_state=None)
+
+
+def mle_discrete_lvm(model, optimizer, key, num_steps, *args, **kwargs):
+    '''
+    A function to perform MLE on a numpyro model with ONE DISCRETE latent variable per observation.
+    Note: this function assumes NO CONTINUOUS latent variables.
+
+    Arguments:
+        model: a function representing a numpyro model
+        optimizer: a numpyro optimizer (e.g. optimizer = numpyro.optim.Adam(step_size=0.01))
+        key: a random generator key
+        num_steps: the number of iterations of gradient descent 
+        *args, **kwargs: captures all arguments your model takes in
+    
+    Returns: An object containing,
+        model_mle: The model with parameters fixed those that maximize the likelihood
+        parameters_mle: The values of the parameters that maximize the likelihood
+        losses: the loss function for the MLE for every step of gradient descent
+        log_likelihood: the log-likelihood of the model for every step of gradient descent
+    '''
+
+    # There's nothing to approximate, so the guide is empty
+    def guide(*args, **kwargs):
+        pass
+        
+    svi = numpyro.infer.SVI(model, guide, optimizer, loss=_DiscreteLVMLoss())
+
+    svi_result = svi.run(key, num_steps, *args, **kwargs)
+    print('Done.')
     
     params = svi_result.params    
     result = argparse.Namespace(
@@ -275,4 +344,20 @@ def mle_discrete_lvm(model, optimizer, key, num_steps, *args, latent_variables=[
     )
 
     return result
-'''
+
+
+def infer_p_z_given_x(model, *args, **kwargs):
+    '''
+    A function that computes the distribution of the discrete latent variable given the observed data,
+    p(z_n | x_n), for each observation (e.g. the probability that it belongs to each cluster).
+
+    Arguments:
+        model: a fitted numpyro model (e.g. result.model_mle, returned by mle_discrete_lvm)
+        *args, **kwargs: captures all arguments your model takes in
+    
+    Returns: An array of shape (N, K), in which element (n, k) is p(z_n = k | x_n). 
+        Each row sums to 1.
+    '''
+
+    log_joint = _discrete_lvm_log_joint(model, {}, jrandom.PRNGKey(0), args, kwargs)
+    return jax.nn.softmax(log_joint, axis=0).T
