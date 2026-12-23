@@ -1,6 +1,6 @@
 # The Ethics of Data
 
-**Context:** So far, we've been given data from our collaborators at the IHH and we've done our best to help answer their scientific questions. Without much reflection, we can easily conclude that we've done "good" in the world; after all, we've just been doing our best to improve patient care for beings across the galaxy. But is this the limit to our role at our IHH? Or are we also responsible for asking the "bigger questions"---to question our professional role from an ethical perspective? 
+**Context:** So far, we've been given data from our collaborators at the IHH and we've done our best to help answer their scientific questions. Without much reflection, we can easily conclude that we've done "good" in the world; after all, we've just been doing our best to improve patient care for beings across the galaxy. But is this the limit to our role at the IHH? Or are we also responsible for asking the "bigger questions"---to question our professional role from an ethical perspective? 
 
 **Challenge:** One challenge we may have is that we don't even know what we should ask ourselves. It's therefore important we work with a diverse team that can help us examine our blind spots: e.g. colleagues with different identities/backgrounds, people affected by our AI/ML systems, experts on gender and critical race theory, anthropology, philosophy, science and technology studies, history of science, and more. 
 
@@ -27,7 +27,7 @@ All three questions are fundamentally concerned with *representation*. Data offe
 * Pick one example from Chapter 4 of Data Feminism. In what way(s) would this author argue that the example dehumanized people through data?
 
 **Part 3:** Read *[Dehumanization in Medicine: Causes, Solutions, and Functions](https://search.ebscohost.com/login.aspx?direct=true&db=edsfra&AN=edsfra.25778882&site=eds-live&authtype=ip,sso&custid=s8895369)*.
-* In the process of developing ML models for healthcare contexts, are we at risk of dehumanizing patients? Which of the six causes identified by the author are applicable to us (and why). Are there causes that are applicable to us that aren't mentioned?
+* In the process of developing ML models for healthcare contexts, are we at risk of dehumanizing patients? Which of the six causes identified by the author are applicable to us (and why)? Are there causes that are applicable to us that aren't mentioned?
 * Read *[Words, Do No Harm](https://www.hopkinsmedicine.org/news/articles/2023/05/words-do-no-harm)*. What are the ways in which dehumanizing language can affect patient care? 
 * Is there language we use when talking about ML that's implicitly dehumanizing? 
 ````

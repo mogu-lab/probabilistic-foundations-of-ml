@@ -1,6 +1,6 @@
 # The Ethics of Learning from Data
 
-**Context:** In the past few chapters, we've developed the machinery necessary to fit ML models to data. We can then use these fitted models for a variety of tasks, like answering scientific questions, making future predictions, etc. With this new power, we also have a new responsibility: we must understand the *limitations* of what our models can learn from data. By this, we don't mean what types of data sets a model can successfully capture---we mean what conclusions can we ethically and responsibly draw about people and society, and how these conclusions should inform social change. 
+**Context:** In the past few chapters, we've developed the machinery necessary to fit ML models to data. We can then use these fitted models for a variety of tasks, like answering scientific questions, making future predictions, etc. With this new power, we also have a new responsibility: we must understand the *limitations* of what our models can learn from data. By this, we don't mean what types of data sets a model can successfully capture---we mean what conclusions we can ethically and responsibly draw about people and society, and how these conclusions should inform social change. 
 
 **Challenge:** As before, nothing about the technical materials we've presented so far can point us in the right direction. We must turn to our colleagues who study the broader sociotechnical system in which we live to help us interrogate our practice. 
 
