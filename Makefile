@@ -15,3 +15,8 @@ docker:
 
 serve:
 	jupyter-book start --execute
+
+# Shows the git status of this repo, and of every repo cloned inside of it
+.PHONY: status
+status:
+	@$(foreach repo,. $(patsubst %/.git,%,$(wildcard */.git)),echo "=== $(notdir $(abspath $(repo))) ==="; git -C $(repo) -c color.status=always status --short --branch; echo;) true
