@@ -419,8 +419,26 @@ footer.footer > :first-child {
 }
 
 
-/* Let the text and the footer use the space of the right-hand panel */
-@media (min-width: 1024px) {
+/* While the burger menu shows: the same centered text column as on narrower windows */
+@media (min-width: 1024px) and (max-width: 1279px) {
+    article.content > *,
+    footer.footer > * {
+        grid-column: 1 / -1;
+        justify-self: center;
+        width: 100%;
+        max-width: 699px;
+    }
+
+    /* the footer logo stays at the right edge of that column */
+    footer.footer > :last-child {
+        width: auto;
+        margin-right: calc((100% - 699px) / 2);
+    }
+}
+
+/* Once the contents are on the left: let the text and the footer use the space of the
+   right-hand panel */
+@media (min-width: 1280px) {
     article.content > *,
     footer.footer > * {
         grid-column: body-start / page-end;
