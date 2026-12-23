@@ -114,6 +114,7 @@ def plot_classifier_of_control_vs_age_and_dose(
     dbd = DecisionBoundaryDisplay(
         xx0=test_age, 
         xx1=test_dose, 
+        n_classes=2,
         response=p_control_given_age_and_dose,        
     ).plot(
         ax=ax,

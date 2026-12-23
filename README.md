@@ -57,9 +57,12 @@ The book uses [Jupyter Book 2](https://jupyterbook.org), configured in `myst.yml
 
 ## Docker
 
+The `Dockerfile` makes the image that DeepNote projects run on. When changing the Python version, change it there, in the workflow files, and in the installation instructions above, and then regenerate the `.dill` files.
+
 1. After updating the `requirements.txt` file, run `make docker` to recreate the docker image.
 2. Then, tag the new image with a new version number: e.g., `docker tag yanivyacoby/wellesley-cs345 yanivyacoby/wellesley-cs345:v0`.
 3. Finally run push the tagged version: e.g. `docker push yanivyacoby/wellesley-cs345:v0`.
+4. In DeepNote, switch one project to the new tag and run a homework from top to bottom before switching the rest.
 
 
 
