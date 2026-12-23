@@ -1,6 +1,6 @@
 # The Ethics of Machine Learning: A View from History
 
-**Context:** In the previous chapters on ethics, we've considered how societal values shape data collection and modeling choices. We will now dive more deeply into the historical context from which many ideas behind statistics and probabilistic ML emerged. We will use this historical context as a way to reflect and question the ethics behind our own practice. 
+**Context:** In the previous chapters on ethics, we've considered how societal values shape data collection and modeling choices. We will now dive more deeply into the historical context from which many ideas behind statistics and probabilistic ML emerged. We will use this historical context as a way to reflect on and question the ethics behind our own practice. 
 
 **Challenge:** The specific movement we will examine is eugenics. We recognize that many of the topics here may be uncomfortable to you---we will read documents concerned with offensive discriminatory ideologies. We have chosen these topics because we consider them important to modern discussions of ethics in ML/AI. We ask that you maintain open communication with us about how you're feeling as you make your way through these readings and exercises. 
 
@@ -42,7 +42,7 @@ Then, answer:
 ## The Birth of Modern Statistics
 
 
-When reading about Craniometry in *The Mismeasure of Man*, it's hard not to wonder what was going on through those scientists' minds. It feels like their science is more rooted in desperation than it is in the real world--- desperation to justify to others their superiority as white, European, cis-male academics. And to do so in a way that is most "objective" by rooting their arguments in numbers and statistics. It's also hard not to mock them for their ridiculous obsession with measuring and quantifying everything around them in hopes of arriving at some universal formulae. Finally, in viewing eugenics in this way, we may be tempted to dismiss eugenics as a "blip" in history---a period marked by un-scientific practices used to justify clearly incorrect beliefs (e.g. that intelligence can be measured from brain sizes, that there exists some ranking of humans). 
+When reading about Craniometry in *The Mismeasure of Man*, it's hard not to wonder what was going on through those scientists' minds. It feels like their science is more rooted in desperation than it is in the real world---desperation to justify to others their superiority as white, European, cis-male academics. And to do so in a way that is most "objective" by rooting their arguments in numbers and statistics. It's also hard not to mock them for their ridiculous obsession with measuring and quantifying everything around them in hopes of arriving at some universal formulae. Finally, in viewing eugenics in this way, we may be tempted to dismiss eugenics as a "blip" in history---a period marked by un-scientific practices used to justify clearly incorrect beliefs (e.g. that intelligence can be measured from brain sizes, that there exists some ranking of humans). 
 
 However, here, we argue that dismissing eugenics as bad science is irresponsible. As we will show next, eugenics has fundamentally shaped statistics, science, and policy for years to come.
 
@@ -77,7 +77,7 @@ Many of the techniques introduced in this class were created by leaders of the e
 * Have you noticed other potential similarities between practices of eugenics and practices of data science / ML?
 
 **Part 2:** Read, *[Do artifacts have politics?](https://faculty.cc.gatech.edu/~beki/cs4001/Winner.pdf)*
-* How will the legacy of Robert Moses continue to shape New York City? Making a parallel to eugenics, how might the legacy of Galton, Pearson, and Fisher may continue to shape science? ML? 
+* How will the legacy of Robert Moses continue to shape New York City? Making a parallel to eugenics, how might the legacy of Galton, Pearson, and Fisher continue to shape science? ML? 
 * How does the author define "inherently political technologies"? Explain an example they provide. 
 * How would the author argue that the autocomplete system embedded in our email is inherently political? 
 * What argument can you make that statistical methods are politically neutral?
@@ -121,7 +121,7 @@ Read, *[The TESCREAL bundle: Eugenics and the promise of utopia through artifici
 
 By this point, you may be thinking, why did we learn all of this ML just to tear this knowledge down in the end? Given the deep ties between ML and eugenics, how can we ethically and responsibly move forward as technologists? There are a few things we hope you took away from the readings and exercises so far. 
 
-**Everything is political.** As we've seen in earlier units on ethics, data, modeling, and interpretation of results are not neutral. The questions we ask and the scientific process we follow are informed by our societal values, and are therefore not neutral. In the context of eugenics, the needs of the movement (e.g. statistics to justify differences between races), motivated the development of statistical methodology. Without these needs, perhaps Galton, Pearson and Fisher would have developed totally different tools? The methodology they developed itself---that is, the math---may implicitly enforce eugenics ideals (e.g. averages representing the "ideal" human). Everything can and should be interrogated from a variety of lenses. 
+**Everything is political.** As we've seen in earlier units on ethics, data, modeling, and interpretation of results are not neutral. The questions we ask and the scientific process we follow are informed by our societal values, and are therefore not neutral. In the context of eugenics, the needs of the movement (e.g. statistics to justify differences between races) motivated the development of statistical methodology. Without these needs, perhaps Galton, Pearson and Fisher would have developed totally different tools? The methodology they developed itself---that is, the math---may implicitly enforce eugenics ideals (e.g. averages representing the "ideal" human). Everything can and should be interrogated from a variety of lenses. 
 
 **More specifically, math and science are human-made.** All knowledge you learned in math, statistics, and computer science courses was created by humans. For example, the MLE does not exist in nature; it is not the universally "right" way to fit a probabilistic model (also human-made) to data. It was invented by a person a little over 100 years ago. It therefore deserves to be questioned and interrogated. 
 

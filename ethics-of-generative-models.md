@@ -1,7 +1,7 @@
 # The Ethics of Generative Models in Sociotechnical Systems
 
 
-**Contexts:** We can evaluate predictive models in terms of their prediction error, confusion matrices, etc. Moreover, we can begin to assess for discrimination by comparing these notions of predictive error across different subgroups in our data. Can we do the same for generative models?
+**Context:** We can evaluate predictive models in terms of their prediction error, confusion matrices, etc. Moreover, we can begin to assess for discrimination by comparing these notions of predictive error across different subgroups in our data. Can we do the same for generative models?
 
 **Challenge:** Generative models pose new challenges for evaluation. Log-likelihood allows us to compare different generative models, but how can we tell if a model's log-likelihood is sufficiently high for some downstream task? And how can we determine whether the generative model learned generates biased data (e.g. data that reinforces stereotypes)? 
 
@@ -14,7 +14,7 @@
 ## Broader Impact Analysis
 
 ````{admonition} Exercise: Conduct a Broader Impact Analysis
-In this exercise, we'll be looking at the ways in which Generative AI models reproduce and reinforce systemic racism, sexism, etc. These readings show that, the biases exhibited by these models are *even worse* than the biases we see in real life. For example, the portion of doctors identifying as women is already significantly smaller than the portion of doctors identifying as men. However, when asked to generate portraits of doctors, AI will generate portraits in which gender proportions are even more skewed. 
+In this exercise, we'll be looking at the ways in which Generative AI models reproduce and reinforce systemic racism, sexism, etc. These readings show that the biases exhibited by these models are *even worse* than the biases we see in real life. For example, the portion of doctors identifying as women is already significantly smaller than the portion of doctors identifying as men. However, when asked to generate portraits of doctors, AI will generate portraits in which gender proportions are even more skewed. 
 
 Read **one** of the following:
 * [Stable Bias: Evaluating Societal Representations in Diffusion Models](https://arxiv.org/pdf/2303.11408).

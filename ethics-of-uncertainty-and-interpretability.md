@@ -2,7 +2,7 @@
 
 **Context:** When considering AI systems in sociotechnical contexts, it's important to consider the ways in which AI will be used---that is, the human-AI collaboration. So far, we've hinted that both interpretability and uncertainty are important for building ethical, fair, and trustworthy systems. 
 
-**Challenge:** As we will see, human-AI collaboration doesn't always work as intended. As a result, it's important to devote as much to studying human-AI collaboration as to the development of AI systems alone. 
+**Challenge:** As we will see, human-AI collaboration doesn't always work as intended. As a result, it's important to devote as much attention to studying human-AI collaboration as to the development of AI systems alone. 
 
 **Outline:** 
 1. What do we need for effective Human-AI collaborations?
@@ -43,7 +43,7 @@ Note: This paper focuses on recidivism prediction. There are many criticisms of 
 **Part 2:** From *[Moral Crumple Zones: Cautionary Tales in Human-Robot Interaction](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2757236)*, read "Introduction," "Robots on the road," and "Conclusion."
 * What were the sources of failure in the self-driving Uber car accident? 
 * In the accident, who ended up being held responsible? Do you agree with this? Why or why not? 
-* Do you think that if the self-driving AI had some notion of uncertainty, would it have helped avoid the accident? If so, in what ways? If not, why not?
+* Do you think that if the self-driving AI had some notion of uncertainty, it would have helped avoid the accident? If so, in what ways? If not, why not?
 * What's a "moral crumple zone"? Instantiate this using the Google incidents from 2015-2017. 
 * What are the author's criticisms of the human-in-the-loop paradigm?
 

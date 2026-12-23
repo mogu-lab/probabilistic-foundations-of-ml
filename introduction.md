@@ -21,7 +21,7 @@ You've been hired to join the machine learning team at the Intergalactic Hypothe
 
 **The Machine Learning (ML) Team.** As a result, the IHH has created a new ML team---the first of its kind! And they have hired you to join them. The goal of the team is to assist IHH researchers and clinicians in:
 * Answering scientific questions, like better understanding the course of certain diseases.
-* Develop predictive models to identify patients at risk of certain diseases. 
+* Developing predictive models to identify patients at risk of certain diseases. 
 
 The challenges they encounter in their data are unique, so as a result, you may have to develop *new ML methods* to address their unique problems. 
 
@@ -32,7 +32,7 @@ The challenges they encounter in their data are unique, so as a result, you may 
 
 
 **Your Role.** Your role at the IHH requires you to consider three aspects of ML method application and development:
-1. **Safety.** Patient safety is everything. As such, the ML methods you develop must be accurate; an incorrect prediction may cause patients harm. Moreover, in cases where it's not possible to make accurate predictions, your ML methods must indicate to its users the limits of their knowledge (i.e. they must quantify uncertainty). For example, if a patient arrives at the IHH whose profile is different than all previous patients your ML method has seen, it should *flag it* for careful clinician screening.
+1. **Safety.** Patient safety is everything. As such, the ML methods you develop must be accurate; an incorrect prediction may cause patients harm. Moreover, in cases where it's not possible to make accurate predictions, your ML methods must indicate to their users the limits of their knowledge (i.e. they must quantify uncertainty). For example, if a patient arrives at the IHH whose profile is different than all previous patients your ML method has seen, it should *flag it* for careful clinician screening.
 2. **Validity.** The models you develop must be scientifically plausible; otherwise, IHH clinicians won't be able to use them to advance clinical science.
 3. **Ethics.** Whenever computerized systems interact with humans, we have to proactively think of ethical challenges we will face; for example, what if our ML methods are less accurate for one group of patients? When things go wrong, who is held responsible?
 
@@ -89,7 +89,7 @@ Next, let's highlight some of the advantages of the paradigm.
 ## Why Use Probabilistic ML?
 
 
-**Advantage 1: Distributions $\rightarrow$ Uncertainty Quantification and Generative Models.** In safety-critical applications of ML, uncertainty matters just as much as accuracy. The probabilistic perspective will allow us to capture the uncertainty of our method's predictions (they will tell us when they are unsure about a prediction). What is uncertainty exactly? and how will we quantify it? Stick around to find out. 
+**Advantage 1: Distributions $\rightarrow$ Uncertainty Quantification and Generative Models.** In safety-critical applications of ML, uncertainty matters just as much as accuracy. The probabilistic perspective will allow us to capture the uncertainty of our method's predictions (they will tell us when they are unsure about a prediction). What is uncertainty exactly? And how will we quantify it? Stick around to find out. 
 
 Next, the probabilistic perspective will allow us to develop *generative models*; for example, models that can convert text into high-resolution images, generate new musical compositions, etc. These models are probabilistic because they learn the *distribution* of the data they are given. 
 
@@ -119,7 +119,7 @@ align: center
 Types of ML methods, adapted from [this website](https://resources.experfy.com/ai-ml/coding-deep-learning-for-beginners-types-of-machine-learning/).
 ```
 
-Supervised ML typically refers to predictive methods---methods that predict a "label" $y$ from an input $x$ (as we did in our blood pressure example). The label "supervises" the method to give us the desired output. In contrast, unsupervised ML are only given inputs $x$ and are asked to predict some label with useful properties. In this sense, they are "unsupervised." For example, given a collection of patients' medical histories as inputs, $x$, we may want to cluster similar patients. We can then see if groups of similar patients benefit from similar treatments, etc. 
+Supervised ML typically refers to predictive methods---methods that predict a "label" $y$ from an input $x$ (as we did in our blood pressure example). The label "supervises" the method to give us the desired output. In contrast, unsupervised ML methods are only given inputs $x$ and are asked to predict some label with useful properties. In this sense, they are "unsupervised." For example, given a collection of patients' medical histories as inputs, $x$, we may want to cluster similar patients. We can then see if groups of similar patients benefit from similar treatments, etc. 
 
 This taxonomy of ML methods largely comes from the non-probabilistic perspective, since under this perspective, each method requires a different derivation, different fitting algorithms, and different theoretical analyses to understand its properties. This poses two challenges for developing new ML methods:
 1. It's hard to come up with a brand new ML method if we don't have a unified framework for developing methods.
@@ -128,7 +128,7 @@ This taxonomy of ML methods largely comes from the non-probabilistic perspective
 In contrast, the probabilistic perspective allows us to derive all of these methods under a *unified framework*. This framework will allow us to develop unique methods more easily---e.g. methods that have supervised *and* unsupervised components---and to better analyze these methods. We will therefore abandon this taxonomy in the class. 
 
 
-**Advantage 3: Explicit Modeling Assumptions $\rightarrow$ Highlights Subjectivity.** While we'd like to think of ML systems as data-driven wizardry---you just give it data and it does the "right thing"---we'll show in this course that *this is a myth*. It's not theoretically possible to build such a system; all systems make assumptions. For safety-critical applications, like the ones at the IHH, it's important that these assumptions are *explicit*. This is another strength of the probabilistic paradigm. In expressing our beliefs about the data via *generative story*, we list all assumptions we've made about the data. This will allow us to better interrogate our assumptions when our method behaves poorly (e.g. when our method is inaccurate, unfair, over-confident, etc.). 
+**Advantage 3: Explicit Modeling Assumptions $\rightarrow$ Highlights Subjectivity.** While we'd like to think of ML systems as data-driven wizardry---you just give it data and it does the "right thing"---we'll show in this course that *this is a myth*. It's not theoretically possible to build such a system; all systems make assumptions. For safety-critical applications, like the ones at the IHH, it's important that these assumptions are *explicit*. This is another strength of the probabilistic paradigm. In expressing our beliefs about the data via a *generative story*, we list all assumptions we've made about the data. This will allow us to better interrogate our assumptions when our method behaves poorly (e.g. when our method is inaccurate, unfair, over-confident, etc.). 
 
 
 
@@ -143,11 +143,11 @@ This course consists of several parts, outlined below. We designed the course to
 
 **Part 1: Introduction.** Before starting to learn ML, we'll get comfortable with `Jax`, a popular Python library for high-performance numerical computing. This library powers many ML libraries and is popular amongst ML researchers. We will use it as the basis for all code we write in the course.
 
-**Part 2: Directed Graphical Models.** We'll then shift over to learning the *language* of probabilistic models. That is, we'll learn how to specify probabilistic models (like the generative story above), using probability distributions. We will start to gain intuition for what types of models are useful for which tasks. Will do all of this in `NumPyro`, a probabilistic programming language. `NumPyro` will allow us to translate our generative story directly into code we can run. 
+**Part 2: Directed Graphical Models.** We'll then shift over to learning the *language* of probabilistic models. That is, we'll learn how to specify probabilistic models (like the generative story above), using probability distributions. We will start to gain intuition for what types of models are useful for which tasks. We'll do all of this in `NumPyro`, a probabilistic programming language. `NumPyro` will allow us to translate our generative story directly into code we can run. 
 
 **Part 3: Frequentist Learning.** Using the language we developed in the previous part, we will now introduce our first model-fitting algorithm. With the language to express models *and* an algorithm to fit models to data, we will next begin to explore different types of commonly used ML models: predictive and generative models. 
 
-**Part 4: Predictive Models.** The first model class we'll explore is predictive models. As the name suggests, these models are designed to make predictions (like in the dose / blood pressure example), and represent "supervised learning." We will also learn how make our models expressive using tools from Deep Learning (specifically, neural networks). 
+**Part 4: Predictive Models.** The first model class we'll explore is predictive models. As the name suggests, these models are designed to make predictions (like in the dose / blood pressure example), and represent "supervised learning." We will also learn how to make our models expressive using tools from Deep Learning (specifically, neural networks). 
 
 **Part 5: Generative Models.** The second model class we'll explore is generative models. As the name suggests, these models can generate realistic-looking synthetic data (like those text-to-image models you may have played with). 
 

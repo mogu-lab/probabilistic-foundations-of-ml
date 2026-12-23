@@ -31,7 +31,7 @@ jax.config.update('jax_enable_x64', True)
 
 
 ###############################################################################
-# Utiliites for Units on Directed Graphical Models
+# Utilities for Units on Directed Graphical Models
 ###############################################################################
 
 DAYS_OF_WEEK = [
@@ -65,7 +65,7 @@ def convert_condition_to_int(c):
 
 
 ###############################################################################
-# Utiliites for Units on Predictive Models
+# Utilities for Units on Predictive Models
 ###############################################################################
 
 
@@ -238,7 +238,7 @@ def plot_all_regression_models_of_comfort_vs_intensity(data, models):
 
 
 ###############################################################################
-# Utiliites for Units on Generative Models
+# Utilities for Units on Generative Models
 ###############################################################################
 
 
@@ -279,7 +279,7 @@ def neural_network_fn(name, N, layers, activation_fn=stax.LeakyRelu):
         if idx < len(layers) - 2:
             modules.append(activation_fn)
 
-    # Register the neural networks parameters with numpyro.param
+    # Register the neural network's parameters with numpyro.param
     return numpyro.module(
         name,
         stax.serial(*modules),
@@ -348,7 +348,7 @@ def animate_latent_space_path(result, z1, z2, num_points=50, speed=10):
     assert(z_mu.ndim == 2)
     assert(z_mu.shape[-1] == 2)
 
-    # Interpolate between z1 to z2 to create a "path" in the latent space
+    # Interpolate from z1 to z2 to create a "path" in the latent space
     rho = jnp.linspace(0.0, 1.0, num_points)[..., None]
     z_path = z1[None, ...] * rho + z2[None, ...] * (1.0 - rho)
 
