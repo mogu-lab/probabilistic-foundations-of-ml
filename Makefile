@@ -1,6 +1,13 @@
 build:
 	HOST=127.0.0.1 TQDM_DISABLE=1 PYTHONWARNINGS="ignore:IProgress not found,ignore::FutureWarning" jupyter-book build --html --execute --strict
 
+# Regenerates everything in the data directory (requires the solutions repos; see README)
+.PHONY: data
+data:
+	python cs245-hw-solutions/cs245_data.py
+	TQDM_DISABLE=1 python cs245-hw-solutions/pretrained.py
+	python cs345-hw-solutions/cs345_data.py
+
 plots:
 	python static_plots.py
 

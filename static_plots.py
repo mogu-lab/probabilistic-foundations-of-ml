@@ -1,4 +1,5 @@
 import os
+import sys
 import math
 
 import matplotlib
@@ -25,7 +26,10 @@ from sklearn.preprocessing import StandardScaler, PolynomialFeatures
 from sklearn.gaussian_process.kernels import RBF, ConstantKernel, WhiteKernel
 
 from utils import *
-from data import *
+
+# The staff solutions are assumed to be nested in this repo (see README)
+sys.path.append(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'cs245-hw-solutions'))
+from cs245_data import ABILITY_NOISE_SCALE
 
 
 OUTPUT_DIR = '_static/figs'
@@ -558,8 +562,8 @@ def gp_regression_online():
     scaler = StandardScaler()
     X_scaled = scaler.fit_transform(X, y)
 
-    std_dev = ABILITY_STD_DEV.item() / 20.0
-    kernel = ConstantKernel(0.1, 'fixed') * RBF() + WhiteKernel(std_dev, 'fixed')
+    noise_var = ABILITY_NOISE_SCALE ** 2.0
+    kernel = ConstantKernel(0.1, 'fixed') * RBF() + WhiteKernel(noise_var, 'fixed')
     
     gp_kwargs = dict(
         kernel=kernel,
@@ -586,7 +590,7 @@ def gp_regression_online():
             model = model.fit(X_scaled[:points], y[:points])
 
         mean, cov = model.predict(scaler.transform(test_X), return_cov=True)
-        cov -= np.eye(cov.shape[0]) * (std_dev - 1e-10)
+        cov -= np.eye(cov.shape[0]) * (noise_var - 1e-10)
 
         test_y = jrandom.multivariate_normal(
             jrandom.PRNGKey(seed=0), mean, cov, shape=(30,),
@@ -621,7 +625,7 @@ def plot_nn_ensemble():
         data['Age'], data['Telekinetic-Ability'],
         color='black', alpha=0.5, marker='x', label='Data',
     )
-    plt.axvspan(78, 93, alpha=0.5, color='red', label='No Data')
+    plt.axvspan(78, 86, alpha=0.5, color='red', label='No Data')
 
     X_test = np.linspace(data['Age'].min(), data['Age'].max(), 100)[..., None]
     

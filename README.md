@@ -20,6 +20,22 @@ Probabilistic Foundations of Machine Learning (c) 2024 by [Yaniv Yacoby](https:/
 **Note:** Only install packages with `pip`. Micromamba seems to store the local paths on the machine.
 
 
+## Repository Layout
+
+This repo assumes that the course repos below are cloned *inside* of it, so that scripts can directly import from one another. (They're listed in `.gitignore`, so they won't be committed here.)
+
+* `cs245` and `cs345`: the course websites.
+* `cs245-hw-solutions` and `cs345-hw-solutions`: the staff solutions (private). They also contain the code that generates all of the data in `data`, since it gives away answers to the homework:
+  * `cs245-hw-solutions/cs245_data.py`: the data for CS 245.
+  * `cs245-hw-solutions/pretrained.py`: the data and pre-trained models (the `.dill` files) for the model selection chapter.
+  * `cs345-hw-solutions/cs345_data.py`: the data for CS 345.
+
+The solutions repos are only needed to regenerate the data and the static plots (`make plots`). Building and deploying the book works without them.
+
+* `make data` regenerates all of the data and pre-trained models in `data`. Everything is seeded, but new versions of `jax` may still generate different random numbers. If the data changes, re-run the homework solutions, and check that the text still matches the results.
+* `make status` shows the git status of all of the repos at once.
+
+
 ## Building the Book
 
 The book uses [Jupyter Book 2](https://jupyterbook.org), configured in `myst.yml`. It requires Node.js 22 or newer.
@@ -59,7 +75,7 @@ The book uses [Jupyter Book 2](https://jupyterbook.org), configured in `myst.yml
 
 The `Dockerfile` makes the image that DeepNote projects run on. When changing the Python version, change it there, in the workflow files, and in the installation instructions above, and then regenerate the `.dill` files.
 
-**Important:** the `.dill` files in `data` only load with the Python and jax versions that made them. Whenever either version changes, regenerate them with `python pretrained.py` *and* rebuild the DeepNote image, so that the book and DeepNote always match.
+**Important:** the `.dill` files in `data` only load with the Python and jax versions that made them. Whenever either version changes, regenerate them with `python cs245-hw-solutions/pretrained.py` *and* rebuild the DeepNote image, so that the book and DeepNote always match.
 
 1. After updating the `requirements.txt` file, run `make docker` to recreate the docker image.
 2. Then, tag the new image with a new version number: e.g., `docker tag yanivyacoby/wellesley-cs345 yanivyacoby/wellesley-cs345:v0`.
