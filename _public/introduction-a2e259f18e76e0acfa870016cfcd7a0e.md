@@ -155,8 +155,6 @@ This course consists of several parts, outlined below. We designed the course to
 
 **Part 7: Bayesian Inference.** Now that we've instantiated the probabilistic ML paradigm a number of times, we'll introduce a second model-fitting algorithm. This model-fitting algorithm will allow us to quantify uncertainty. 
 
-**Part 8: Special Topics.** Finally, we will connect the topics covered in class to current probabilistic ML research. 
-
 
 
 
