@@ -29,7 +29,7 @@ from utils import *
 
 # The staff solutions are assumed to be nested in this repo (see README)
 sys.path.append(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'cs245-hw-solutions'))
-from cs245_data import ABILITY_NOISE_SCALE
+from cs245_data import REGRESSION_ABILITY_NOISE
 
 
 OUTPUT_DIR = '_static/figs'
@@ -562,7 +562,7 @@ def gp_regression_online():
     scaler = StandardScaler()
     X_scaled = scaler.fit_transform(X, y)
 
-    noise_var = ABILITY_NOISE_SCALE ** 2.0
+    noise_var = REGRESSION_ABILITY_NOISE.variance.item()
     kernel = ConstantKernel(0.1, 'fixed') * RBF() + WhiteKernel(noise_var, 'fixed')
     
     gp_kwargs = dict(
