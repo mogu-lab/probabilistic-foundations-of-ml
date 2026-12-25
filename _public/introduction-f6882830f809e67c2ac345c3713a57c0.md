@@ -149,11 +149,13 @@ This course consists of several parts, outlined below. We designed the course to
 
 **Part 4: Predictive Models.** The first model class we'll explore is predictive models. As the name suggests, these models are designed to make predictions (like in the dose / blood pressure example), and represent "supervised learning." We will also learn how to make our models expressive using tools from Deep Learning (specifically, neural networks). 
 
-**Part 5: Generative Models.** The second model class we'll explore is generative models. As the name suggests, these models can generate realistic-looking synthetic data (like those text-to-image models you may have played with). 
+**Part 5: Synthesis.** Next, we'll put everything we've learned so far together to answer a scientific question from start to finish. We'll then step back to examine the history of statistics and ML, and what it can teach us about our own practice.
 
-**Part 6: Bayesian Inference.** Now that we've instantiated the probabilistic ML paradigm a number of times, we'll introduce a second model-fitting algorithm. This model-fitting algorithm will allow us to quantify uncertainty. 
+**Part 6: Generative Models.** The second model class we'll explore is generative models. As the name suggests, these models can generate realistic-looking synthetic data (like those text-to-image models you may have played with). 
 
-**Part 7: Special Topics.** Finally, we will connect the topics covered in class to current probabilistic ML research. 
+**Part 7: Bayesian Inference.** Now that we've instantiated the probabilistic ML paradigm a number of times, we'll introduce a second model-fitting algorithm. This model-fitting algorithm will allow us to quantify uncertainty. 
+
+**Part 8: Special Topics.** Finally, we will connect the topics covered in class to current probabilistic ML research. 
 
 
 
