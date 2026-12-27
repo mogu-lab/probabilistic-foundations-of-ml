@@ -1,8 +1,8 @@
 # The Ethics of Approximate Inference: A View from History
 
-**Context:** In the past few chapters, we've looked under the hood of our inference algorithms, and you implemented one of the most influential ones, Metropolis-Hastings (MH), yourself. We derived it using a story about hikers in the fog. But that's not where it came from. Monte Carlo methods, and later MH, were developed by scientists at Los Alamos, the laboratory that built the first atomic bombs, in the years when it was working on a far more destructive weapon: the hydrogen bomb.
+**Context:** In the past few chapters, we've looked under the hood of our inference algorithms, and you implemented one of them, Metropolis-Hastings (MH), yourself. Monte Carlo algorithms like MH are frequently listed among the [top 10 most influential algorithms of the 20th century](https://people.sc.fsu.edu/~jburkardt/fun/misc/algorithms_dongarra.html). They're used in nearly every field of science, as well as in medicine, engineering, and finance. But so far, we haven't told you where they came from. Who developed them, and what for? In this chapter, we'll study their historical context.
 
-**Challenge:** In the chapter on the ethics of machine learning, we saw how eugenics shaped the statistical tools we use. Here, we ask similar questions about a different set of tools, and a different history. This time, the scientists weren't trying to justify a false belief. Many of them were thoughtful people, doing excellent science, and disagreeing with one another about whether they should be doing it at all. What does this history ask of us, when we use these algorithms, and when we develop new ones? As before, some of these topics may be uncomfortable. We ask that you maintain open communication with us about how you're feeling as you make your way through these readings and exercises.
+**Challenge:** In the chapter on the ethics of machine learning, we saw that the history of our statistical tools can change how we think about them. Here, we ask similar questions about a different set of tools, and a different history. We won't tell you what this history is just yet: you'll piece it together from the readings. As you do, ask yourself: what does this history ask of us, when we use these algorithms, and when we develop new ones? As before, some of these topics may be uncomfortable. We ask that you maintain open communication with us about how you're feeling as you make your way through these readings and exercises.
 
 **Outline:** 
 * What was Monte Carlo for?
@@ -15,11 +15,12 @@
 ## What Was Monte Carlo For?
 
 ````{admonition} Exercise: The Origins of Monte Carlo
-Read, *[Hitting the Jackpot: The Birth of the Monte Carlo Method](https://discover.lanl.gov/publications/actinide-research-quarterly/first-quarter-2023/hitting-the-jackpot-the-birth-of-the-monte-carlo-method/)*. As you read, keep in mind that this article was published by Los Alamos National Laboratory, where the method was developed.
-* What problem were the scientists trying to solve? Why couldn't they solve it exactly? How is this similar to the reason we need approximate inference?
-* What did random sampling, and the first electronic computers, make possible that wasn't possible before?
-* How does the article describe the purpose of this work? What does it leave out?
-* If you were to write this article, would you tell the story differently? If so, how? If not, why not?
+Read, *[Oppenheimer, Ulam and Risk Analytics: The Legacy of WWII Scientists on Contemporary Computing](https://poole.ncsu.edu/thought-leadership/article/oppenheimer-ulam-and-risk-analytics-the-legacy-of-wwii-scientists-on-contemporary-computing/)*. 
+* What was Monte Carlo originally developed for? Who developed it?
+* Why did the scientists need to simulate, instead of running an experiment or solving the problem exactly? How is this similar to the reason we need approximate inference?
+* What is Monte Carlo used for today, according to the article? What do these uses have in common with the original one, and what's different?
+* The article was published by a business school. How does it present the method's origins? Is there anything you think it should have said, but didn't?
+* When we introduced Monte Carlo in this class, we didn't mention any of this. Should we have? Does knowing what it was for change how you think about the method?
 ````
 
 
@@ -27,10 +28,9 @@ Read, *[Hitting the Jackpot: The Birth of the Monte Carlo Method](https://discov
 
 The algorithm you implemented was introduced in 1953, in a paper called *Equation of State Calculations by Fast Computing Machines*. It has five authors: Nicholas Metropolis, Arianna Rosenbluth, Marshall Rosenbluth, Augusta Teller, and Edward Teller. In 1970, W. K. Hastings, a statistician, generalized it into the version we use today. We call it "Metropolis-Hastings."
 
-The paper itself isn't about weapons. It's about how matter behaves under different conditions. But its authors worked at Los Alamos, and they ran their algorithm on the laboratory's computer, the MANIAC, whose first task was to perform calculations for the hydrogen bomb.
-
 ````{admonition} Exercise: Whose Algorithm Is It?
 **Part 1:** Read, *[This Month in Physics History: the Metropolis Monte Carlo Algorithm](https://www.aps.org/apsnews/2022/03/rosenbluth-metropolis-monte-carlo-algorithm)*.
+* Where did the authors work? How does their paper relate to what Monte Carlo was originally developed for?
 * What did each of the five authors contribute? How do we know?
 * What was Arianna Rosenbluth's role? What did her career look like afterwards, and why?
 * Why do you think the algorithm was named after Metropolis?
@@ -52,14 +52,14 @@ Read, *[There at the Creation](https://computerhistory.org/blog/there-at-the-cre
 
 ## Who Bore the Consequences?
 
-Between 1946 and 1958, the United States tested 67 nuclear weapons in the Marshall Islands, in the Pacific Ocean. The largest, a hydrogen bomb called "Castle Bravo," was detonated on March 1, 1954. In the exercise below, you'll read about what happened, and about the people who live with its consequences.
+So far, we've focused on the scientists. Next, you'll read about the people who lived with the consequences of their work.
 
-````{admonition} Exercise: Castle Bravo and the Marshall Islands
+````{admonition} Exercise: The People Affected
 **Content Warning:** These readings discuss radiation exposure, illness (including of children), and forced displacement.
 
 **Part 1:** Read, *[Castle Bravo: The Largest U.S. Nuclear Explosion](https://www.brookings.edu/articles/castle-bravo-the-largest-u-s-nuclear-explosion)*.
 * How did the size of the explosion compare with what the scientists had predicted? What had they assumed?
-* What happened to the people of Rongelap? 
+* Who lived nearby? What happened to them?
 * All models make assumptions, and all approximations have errors. Who decided that this one was good enough to act on? Who paid for the error?
 
 **Part 2:** Read, *[Reflections on Nuclear Survivors Day](https://www.kathyjetnilkijiner.com/reflections-on-nuclear-survivors-day/)*, by Kathy Jetñil-Kijiner, a Marshallese poet.
@@ -75,14 +75,14 @@ Between 1946 and 1958, the United States tested 67 nuclear weapons in the Marsha
 
 ## What Are Scientists Responsible For?
 
-In 1949, a committee of scientists was asked to advise the US government on whether to rush to develop the hydrogen bomb. Its chairman was J. Robert Oppenheimer, who had led Los Alamos when it built the first atomic bombs. Its members included Enrico Fermi and Isidor Rabi. They recommended against it. A few months later, President Truman decided to go ahead anyway.
+In 1949, the US government asked a committee of scientists for advice on an important decision. Its chairman was J. Robert Oppenheimer, and its members included Enrico Fermi and Isidor Rabi. You'll now read what they wrote.
 
 ````{admonition} Exercise: Should We Build It?
 **Part 1:** Read the *[General Advisory Committee's Majority and Minority Reports on Building the H-Bomb](https://www.atomicarchive.com/resources/documents/hydrogen/gac-report.html)*. Focus on the two statements at the end, by the majority and by the minority (Fermi and Rabi).
-* What arguments do they make against building the hydrogen bomb? Which are technical, and which are moral?
+* What was the decision, and what did they recommend? Which of their arguments are technical, and which are moral?
 * How do the majority and the minority differ?
 * The members of this committee had expertise that few others had. Did this give them a special responsibility? Did it give them a special right to decide?
-* Their recommendation was rejected. What should a scientist do then? What are the arguments for and against continuing to work on the project?
+* A few months later, President Truman rejected their recommendation. What should a scientist do then? What are the arguments for and against continuing to work on the project?
 
 **Part 2:** Does MH have politics? Recall *[Do artifacts have politics?](https://faculty.cc.gatech.edu/~beki/cs4001/Winner.pdf)*, which you read in the chapter on the ethics of machine learning. In it, Langdon Winner distinguishes between technologies whose *design* settles a political question (like Robert Moses' bridges), and "inherently political technologies," which seem to require particular political relationships.
 * Is MH inherently political? Does it matter that it's now used for medicine, climate science, and nearly every other field?
