@@ -1,18 +1,18 @@
 # The Ethics of Approximate Inference: A View from History
 
-**Context:** In the past few chapters, we've looked under the hood of our inference algorithms, and you implemented one of them, Metropolis-Hastings (MH), yourself. Monte Carlo algorithms like MH are frequently listed among the [top 10 most influential algorithms of the 20th century](https://people.sc.fsu.edu/~jburkardt/fun/misc/algorithms_dongarra.html). They're used in nearly every field of science, as well as in medicine, engineering, and finance. But so far, we haven't told you where they came from. Who developed them, and what for? In this chapter, we'll study their historical context.
+**Context:** In the past few chapters, we've looked under the hood of our approximate inference algorithms, and you've implemented several of them yourselves. Monte Carlo has been part of every one of them: we used it to approximate the ELBO in Variational Inference, and to draw samples from the posterior in Metropolis-Hastings (MH). In fact, Monte Carlo algorithms are frequently listed among the [top 10 most influential algorithms of the 20th century](https://people.sc.fsu.edu/~jburkardt/fun/misc/algorithms_dongarra.html). They're used in nearly every field of science, as well as in medicine, engineering, and finance. But so far, we haven't told you where they came from. Who developed them, and what for? In this chapter, we'll study their historical context.
 
 **Challenge:** In the chapter on the ethics of machine learning, we saw that the history of our statistical tools can change how we think about them. Here, we ask similar questions about a different set of tools, and a different history. We won't tell you what this history is just yet: you'll piece it together from the readings. As you do, ask yourself: what does this history ask of us, when we use these algorithms, and when we develop new ones? As before, some of these topics may be uncomfortable. We ask that you maintain open communication with us about how you're feeling as you make your way through these readings and exercises.
 
 **Outline:** 
-* What was Monte Carlo for?
-* Who gets the credit?
-* Who bore the consequences?
+* What were Monte Carlo algorithms invented for?
+* Who gets the credit for their invention?
+* Who bore the consequences of their use?
 * What are scientists responsible for?
 * What can we learn from this?
 
 
-## What Was Monte Carlo For?
+## What Were Monte Carlo Algorithms Invented For?
 
 ````{admonition} Exercise: The Origins of Monte Carlo
 Read, *[Oppenheimer, Ulam and Risk Analytics: The Legacy of WWII Scientists on Contemporary Computing](https://poole.ncsu.edu/thought-leadership/article/oppenheimer-ulam-and-risk-analytics-the-legacy-of-wwii-scientists-on-contemporary-computing/)*. 
@@ -24,7 +24,7 @@ Read, *[Oppenheimer, Ulam and Risk Analytics: The Legacy of WWII Scientists on C
 ````
 
 
-## Who Gets the Credit?
+## Who Gets the Credit for Their Invention?
 
 The algorithm you implemented was introduced in 1953, in a paper called *Equation of State Calculations by Fast Computing Machines*. It has five authors: Nicholas Metropolis, Arianna Rosenbluth, Marshall Rosenbluth, Augusta Teller, and Edward Teller. In 1970, W. K. Hastings, a statistician, generalized it into the version we use today. We call it "Metropolis-Hastings."
 
@@ -50,7 +50,7 @@ Read, *[There at the Creation](https://computerhistory.org/blog/there-at-the-cre
 ````
 
 
-## Who Bore the Consequences?
+## Who Bore the Consequences of Their Use?
 
 So far, we've focused on the scientists. Next, you'll read about the people who lived with the consequences of their work.
 
