@@ -28,8 +28,6 @@ Read, *[Oppenheimer, Ulam and Risk Analytics: The Legacy of WWII Scientists on C
 So far, we've focused on the development of Monte Carlo methods. Next, you'll read about the people who were impacted by this work.
 
 ```{admonition} Exercise: The People Affected
-**Content Warning:** The readings in Parts 2 and 3 discuss radiation exposure, illness (including of children), and forced displacement.
-
 In 1949, the US government asked a committee of scientists for advice on an important decision. Its chairman was J. Robert Oppenheimer, and its members included Enrico Fermi and Isidor Rabi. You'll now read what they wrote.
 
 **Part 1:** Read the *[General Advisory Committee's Majority and Minority Reports on Building the H-Bomb](https://www.atomicarchive.com/resources/documents/hydrogen/gac-report.html)*. Focus on the two statements at the end, by the majority and by the minority (Fermi and Rabi).
@@ -38,12 +36,12 @@ In 1949, the US government asked a committee of scientists for advice on an impo
 * The members of this committee had expertise that few others had. Did this give them a special responsibility? Did it give them a special right to decide?
 * A few months later, President Truman rejected their recommendation. What should a scientist do then? What are the arguments for and against continuing to work on the project?
 
-**Part 2:** Read, *[Castle Bravo: The Largest U.S. Nuclear Explosion](https://www.brookings.edu/articles/castle-bravo-the-largest-u-s-nuclear-explosion)*.
+**Part 2:** Read, *[Castle Bravo: The Largest U.S. Nuclear Explosion](https://www.brookings.edu/articles/castle-bravo-the-largest-u-s-nuclear-explosion)*. **Content Warning:** This article discusses the effects of nuclear testing on people, including radiation exposure, illness, and forced displacement.
 * How did the size of the explosion compare with what the scientists had predicted? What had they assumed?
 * Who lived nearby? What happened to them?
 * All models make assumptions, and all approximations have errors. Who decided that this one was good enough to act on? Who paid for the error?
 
-**Part 3:** Read, *[Reflections on Nuclear Survivors Day](https://www.kathyjetnilkijiner.com/reflections-on-nuclear-survivors-day/)*, by Kathy Jetñil-Kijiner, a Marshallese poet.
+**Part 3:** Read, *[Reflections on Nuclear Survivors Day](https://www.kathyjetnilkijiner.com/reflections-on-nuclear-survivors-day/)*, by Kathy Jetñil-Kijiner, a Marshallese poet. **Content Warning:** This text discusses the effects of nuclear testing on the author's community, including references to illness and death, some of them of children.
 * What does the author want us to remember?
 * What does this reading tell you that the previous one doesn't?
 
@@ -80,16 +78,18 @@ The algorithm you implemented was introduced in 1953, in a paper called _Equatio
 You've read about scientists who advised against building a weapon, and were overruled. Next, you'll read about others who faced similar questions, both then and now.
 
 ```{admonition} Exercise: The Responsibility of Scientists
-**Part 1:** Read, *[A Scientist Rebels](https://www.cs.ucdavis.edu/~rogaway/classes/188/materials/wiener1.pdf)*, by Norbert Wiener. Wiener was a mathematician at MIT. In this letter from 1947, he responds to a request for a copy of a paper he wrote during the war.
-* What does Wiener refuse to do, and why?
-* Would his refusal have made a difference? Does that matter?
-* Wiener was an established professor. Who can afford to refuse, and who can't?
+**Part 1:** Read, *[Inside the Company Behind the Nazi Concentration Camp Ovens](https://time.com/5371687/nazi-camp-crematorium-builders/)*, about the engineers at Topf and Sons. **Content Warning:** This article discusses the Holocaust, including references to mass murder and the disposal of victims' bodies.
+* What motivated the engineers? Which of these motivations could you find in any workplace?
+* What did they know about how their work was being used?
+* Did they have a choice? How do you know?
 
-**Part 2:** Read, *[The Implicated Scientist](https://arxiv.org/html/2604.18380)*, about the role of AI researchers in the development of weapons.
-* What does it mean to be "implicated"?
-* What's the strongest argument against the authors' position?
-* What would the authors say to Wiener?
-* Who would they say is responsible for how a method is used?
+**Part 2:** Read, *[Cost-of-Ethics Crisis](https://arxiv.org/html/2605.09680v2)*, a study of how computer science students make decisions about jobs. Focus on the introduction, and on the findings about how students explain their decisions.
+* How do the students justify their choices? Which of their reasons also appear in Part 1? Which don't?
+* Which of these reasons might have applied to the scientists who developed Monte Carlo?
+* Which of these reasons have you used yourself, or could you imagine using?
+* What would have to change, for you or around you, to make it easier to choose differently?
+
+**Note:** We're comparing the *pressures* that people face and how they respond to them, not the harms they caused. Nothing in Part 2 is equivalent to the Holocaust.
 
 **Part 3:** Today.
 
