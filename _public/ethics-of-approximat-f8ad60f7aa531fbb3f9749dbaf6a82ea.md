@@ -12,7 +12,7 @@
 - What are scientists responsible for?
 - What can we learn from this?
 
-## What Were Monte Carlo Algorithms Invented For?
+## What were Monte Carlo algorithms invented for?
 
 ```{admonition} Exercise: The Origins of Monte Carlo
 Read, *[Oppenheimer, Ulam and Risk Analytics: The Legacy of WWII Scientists on Contemporary Computing](https://poole.ncsu.edu/thought-leadership/article/oppenheimer-ulam-and-risk-analytics-the-legacy-of-wwii-scientists-on-contemporary-computing/)*.
@@ -23,7 +23,29 @@ Read, *[Oppenheimer, Ulam and Risk Analytics: The Legacy of WWII Scientists on C
 * When we introduced Monte Carlo in this class, we didn't mention any of this. Should we have? Does knowing what it was for change how you think about the method?
 ```
 
-## Who Gets the Credit for Their Invention?
+## Who bore the consequences of the intended use of Monte Carlo algorithms?
+
+So far, we've focused on the scientists. Next, you'll read about the people who lived with the consequences of their work.
+
+```{admonition} Exercise: The People Affected
+**Content Warning:** These readings discuss radiation exposure, illness (including of children), and forced displacement.
+
+**Part 1:** Read, *[Castle Bravo: The Largest U.S. Nuclear Explosion](https://www.brookings.edu/articles/castle-bravo-the-largest-u-s-nuclear-explosion)*.
+* How did the size of the explosion compare with what the scientists had predicted? What had they assumed?
+* Who lived nearby? What happened to them?
+* All models make assumptions, and all approximations have errors. Who decided that this one was good enough to act on? Who paid for the error?
+
+**Part 2:** Read, *[Reflections on Nuclear Survivors Day](https://www.kathyjetnilkijiner.com/reflections-on-nuclear-survivors-day/)*, by Kathy Jetñil-Kijiner, a Marshallese poet.
+* What does the author want us to remember?
+* What does this reading tell you that the previous one doesn't?
+
+**Part 3:** Reflection.
+* Who was in the room when the decisions were made, and who wasn't?
+* In the last few chapters, you saw approximations that looked confident and were wrong: VI's uncertainty in the gap, and chains that missed parts of the posterior. When we use approximate inference at the IHH, who decides whether an approximation is good enough? Who pays if it isn't? Are they the same people?
+* What would you need to tell the people who rely on your model, so that they can take part in this decision? How would you tell them?
+```
+
+## Who got the credit for the invention of Monte Carlo methods?
 
 The algorithm you implemented was introduced in 1953, in a paper called _Equation of State Calculations by Fast Computing Machines_. It has five authors: Nicholas Metropolis, Arianna Rosenbluth, Marshall Rosenbluth, Augusta Teller, and Edward Teller. In 1970, W. K. Hastings, a statistician, generalized it into the version we use today. We call it "Metropolis-Hastings."
 
@@ -48,29 +70,7 @@ Read, *[There at the Creation](https://computerhistory.org/blog/there-at-the-cre
 * What do her story and Arianna Rosenbluth's have in common?
 ```
 
-## Who Bore the Consequences of Their Use?
-
-So far, we've focused on the scientists. Next, you'll read about the people who lived with the consequences of their work.
-
-```{admonition} Exercise: The People Affected
-**Content Warning:** These readings discuss radiation exposure, illness (including of children), and forced displacement.
-
-**Part 1:** Read, *[Castle Bravo: The Largest U.S. Nuclear Explosion](https://www.brookings.edu/articles/castle-bravo-the-largest-u-s-nuclear-explosion)*.
-* How did the size of the explosion compare with what the scientists had predicted? What had they assumed?
-* Who lived nearby? What happened to them?
-* All models make assumptions, and all approximations have errors. Who decided that this one was good enough to act on? Who paid for the error?
-
-**Part 2:** Read, *[Reflections on Nuclear Survivors Day](https://www.kathyjetnilkijiner.com/reflections-on-nuclear-survivors-day/)*, by Kathy Jetñil-Kijiner, a Marshallese poet.
-* What does the author want us to remember?
-* What does this reading tell you that the previous one doesn't?
-
-**Part 3:** Reflection.
-* Who was in the room when the decisions were made, and who wasn't?
-* In the last few chapters, you saw approximations that looked confident and were wrong: VI's uncertainty in the gap, and chains that missed parts of the posterior. When we use approximate inference at the IHH, who decides whether an approximation is good enough? Who pays if it isn't? Are they the same people?
-* What would you need to tell the people who rely on your model, so that they can take part in this decision? How would you tell them?
-```
-
-## What Are Scientists Responsible For?
+## What are scientists responsible for?
 
 In 1949, the US government asked a committee of scientists for advice on an important decision. Its chairman was J. Robert Oppenheimer, and its members included Enrico Fermi and Isidor Rabi. You'll now read what they wrote.
 
@@ -92,7 +92,7 @@ In 1949, the US government asked a committee of scientists for advice on an impo
 * Is there anything you would refuse to work on? How would you know that you've reached that point?
 ```
 
-## What Can We Learn from This?
+## What can we learn from this?
 
 **Where our tools come from matters.** The needs of a particular project, at a particular time, determined which problems received attention, people, and the fastest computers in the world. MH came out of that. This doesn't mean we should stop using it, but it does mean that it wasn't inevitable. Other needs may have led to other tools.
 
