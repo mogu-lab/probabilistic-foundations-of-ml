@@ -85,21 +85,16 @@ You've read about scientists who advised against building a weapon, and were ove
 * Would his refusal have made a difference? Does that matter?
 * Wiener was an established professor. Who can afford to refuse, and who can't?
 
-**Part 2:** With your group, choose one of the following readings. Then, teach it to the rest of the class.
+**Part 2:** Choose *as least one* of the following readings.
 * *[Leaving the Bomb Project](https://www.gwern.net/doc/radiance/1985-rotblat.pdf)*, by Joseph Rotblat, a physicist who left the Manhattan Project before it was completed. Why did he leave? Why does he think others stayed?
 * *[The Dark Side of Science](https://www.the-scientist.com/opinion-the-dark-side-of-science-41697)*, by Heather Douglas, a philosopher of science. Are you responsible for uses of your work that you didn't intend? What if you could have foreseen them?
 * *[The Moral Character of Cryptographic Work](https://www.cs.ucdavis.edu/~rogaway/papers/moral.html)*, by Phillip Rogaway, a computer scientist. Read only the first part, about the social responsibility of scientists. Can technical work be neutral? What does he think that computer scientists should learn from the physicists?
 * *[The Implicated Scientist](https://arxiv.org/html/2604.18380)*, about the role of AI researchers in the development of weapons. What does it mean to be "implicated"? What's the strongest argument against the authors' position?
 
-As a class: what would the author of each reading say to Wiener? Who would they say is responsible for how a method is used?
+Finally, answer: (a) What would the author of each reading say to Wiener? And (b), who would they say is responsible for how a method is used?
 
-**Part 3:** Does MH have politics? Recall _[Do artifacts have politics?](https://faculty.cc.gatech.edu/~beki/cs4001/Winner.pdf)_, which you read in the chapter on the ethics of machine learning. In it, Langdon Winner distinguishes between technologies whose _design_ settles a political question (like Robert Moses' bridges), and "inherently political technologies," which seem to require particular political relationships.
 
-* Is MH inherently political? Does it matter that it's now used for medicine, climate science, and nearly every other field?
-* What argument can you make that MH would not exist, or would look different, without the hydrogen bomb? What does this say about how we choose which problems to work on?
-* How is this history similar to the history of eugenics and statistics? How is it different?
-
-**Part 4:** Today.
+**Part 3:** Today.
 
 * Who funds research in ML today? How might this shape which methods get developed?
 * An algorithm like MH can be used for nearly anything. Does this make the people who develop it less responsible for how it's used?
