@@ -85,14 +85,11 @@ You've read about scientists who advised against building a weapon, and were ove
 * Would his refusal have made a difference? Does that matter?
 * Wiener was an established professor. Who can afford to refuse, and who can't?
 
-**Part 2:** Choose *as least one* of the following readings.
-* *[Leaving the Bomb Project](https://www.gwern.net/doc/radiance/1985-rotblat.pdf)*, by Joseph Rotblat, a physicist who left the Manhattan Project before it was completed. Why did he leave? Why does he think others stayed?
-* *[The Dark Side of Science](https://www.the-scientist.com/opinion-the-dark-side-of-science-41697)*, by Heather Douglas, a philosopher of science. Are you responsible for uses of your work that you didn't intend? What if you could have foreseen them?
-* *[The Moral Character of Cryptographic Work](https://www.cs.ucdavis.edu/~rogaway/papers/moral.html)*, by Phillip Rogaway, a computer scientist. Read only the first part, about the social responsibility of scientists. Can technical work be neutral? What does he think that computer scientists should learn from the physicists?
-* *[The Implicated Scientist](https://arxiv.org/html/2604.18380)*, about the role of AI researchers in the development of weapons. What does it mean to be "implicated"? What's the strongest argument against the authors' position?
-
-Finally, answer: (a) What would the author of each reading say to Wiener? And (b), who would they say is responsible for how a method is used?
-
+**Part 2:** Read, *[The Implicated Scientist](https://arxiv.org/html/2604.18380)*, about the role of AI researchers in the development of weapons.
+* What does it mean to be "implicated"?
+* What's the strongest argument against the authors' position?
+* What would the authors say to Wiener?
+* Who would they say is responsible for how a method is used?
 
 **Part 3:** Today.
 
