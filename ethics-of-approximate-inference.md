@@ -7,8 +7,8 @@
 **Outline:**
 
 - What were Monte Carlo algorithms invented for?
-- Who gets the credit for their invention?
-- Who bore the consequences of their use?
+- Who bore the consequences of the intended use of Monte Carlo algorithms?
+- Who got credited for the invention of Monte Carlo methods?
 - What are scientists responsible for?
 - What can we learn from this?
 
@@ -114,4 +114,4 @@ As a class: what would the author of each reading say to Wiener? Who would they 
 * Will you think differently about Monte Carlo methods the next time you use them? Why or why not?
 * How will what you learned inform your approach to science?
 * What remaining questions do you have?
-````
+```
