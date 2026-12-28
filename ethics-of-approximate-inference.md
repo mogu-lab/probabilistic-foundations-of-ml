@@ -2,7 +2,7 @@
 
 **Context:** In the past few chapters, we've looked under the hood of our approximate inference algorithms, and you've implemented several of them yourselves. Monte Carlo methods have been part of every one of them: we used it to approximate the ELBO in Variational Inference, and to draw samples from the posterior via Metropolis-Hastings (MH). In fact, Monte Carlo algorithms are frequently listed among the [top 10 most influential algorithms of the 20th century](https://amath.colorado.edu/faculty/martinss/Teaching/APPM5720_2016s/top10_algorithms.pdf). They're used in nearly every field of science, as well as in medicine, engineering, and finance. But so far, we haven't told you where they came from. Who developed them, and what for? In this chapter, we'll study their historical context.
 
-**Challenge:** In the chapter on the ethics of machine learning, we saw that the history of our statistical tools can change how we think about them. Here, we ask similar questions about a different set of tools and their history, asking wrestle with: what does this history ask of us? As before, some of these topics may be uncomfortable. We ask that you maintain open communication with us about how you're feeling as you make your way through these readings and exercises.
+**Challenge:** In the chapter on the ethics of machine learning, we saw that the history of our statistical tools can change how we think about them. Here, we ask similar questions about a different set of tools and their history, asking you to wrestle with: what does this history ask of us? As before, some of these topics may be uncomfortable. We ask that you maintain open communication with us about how you're feeling as you make your way through these readings and exercises.
 
 **Outline:**
 
@@ -27,12 +27,11 @@ Read, *[Oppenheimer, Ulam and Risk Analytics: The Legacy of WWII Scientists on C
 
 So far, we've focused on the development of Monte Carlo methods. Next, you'll read about the people who were impacted by this work.
 
-````{admonition} Exercise: The People Affected
-**Content Warning:** These readings discuss radiation exposure, illness (including of children), and forced displacement.
+```{admonition} Exercise: The People Affected
+**Content Warning:** The readings in Parts 2 and 3 discuss radiation exposure, illness (including of children), and forced displacement.
 
 In 1949, the US government asked a committee of scientists for advice on an important decision. Its chairman was J. Robert Oppenheimer, and its members included Enrico Fermi and Isidor Rabi. You'll now read what they wrote.
 
-```{admonition} Exercise: Should We Build It?
 **Part 1:** Read the *[General Advisory Committee's Majority and Minority Reports on Building the H-Bomb](https://www.atomicarchive.com/resources/documents/hydrogen/gac-report.html)*. Focus on the two statements at the end, by the majority and by the minority (Fermi and Rabi).
 * What was the decision, and what did they recommend? Which of their arguments are technical, and which are moral?
 * How do the majority and the minority differ?
@@ -51,7 +50,7 @@ In 1949, the US government asked a committee of scientists for advice on an impo
 **Part 4:** Reflection.
 * Who was in the room when the decisions were made, and who wasn't?
 * In the last few chapters, you saw approximations that looked confident and were wrong: VI's uncertainty in the gap, and chains that missed parts of the posterior. When we use approximate inference at the IHH, who decides whether an approximation is good enough? Who pays if it isn't? Are they the same people?
-````
+```
 
 ## Who got credited for the invention of Monte Carlo methods?
 
@@ -78,19 +77,34 @@ The algorithm you implemented was introduced in 1953, in a paper called _Equatio
 
 ## What are scientists responsible for?
 
-**Part 1:** Does MH have politics? Recall _[Do artifacts have politics?](https://faculty.cc.gatech.edu/~beki/cs4001/Winner.pdf)_, which you read in the chapter on the ethics of machine learning. In it, Langdon Winner distinguishes between technologies whose _design_ settles a political question (like Robert Moses' bridges), and "inherently political technologies," which seem to require particular political relationships.
+You've read about scientists who advised against building a weapon, and were overruled. Next, you'll read about others who faced similar questions, both then and now.
 
-- Is MH inherently political? Does it matter that it's now used for medicine, climate science, and nearly every other field?
-- What argument can you make that MH would not exist, or would look different, without the hydrogen bomb? What does this say about how we choose which problems to work on?
-- How is this history similar to the history of eugenics and statistics? How is it different?
+```{admonition} Exercise: The Responsibility of Scientists
+**Part 1:** Read, *[A Scientist Rebels](https://www.cs.ucdavis.edu/~rogaway/classes/188/materials/wiener1.pdf)*, by Norbert Wiener. Wiener was a mathematician at MIT. In this letter from 1947, he responds to a request for a copy of a paper he wrote during the war.
+* What does Wiener refuse to do, and why?
+* Would his refusal have made a difference? Does that matter?
+* Wiener was an established professor. Who can afford to refuse, and who can't?
 
-**Part 2:** Today.
+**Part 2:** With your group, choose one of the following readings. Then, teach it to the rest of the class.
+* *[Leaving the Bomb Project](https://www.gwern.net/doc/radiance/1985-rotblat.pdf)*, by Joseph Rotblat, a physicist who left the Manhattan Project before it was completed. Why did he leave? Why does he think others stayed?
+* *[The Dark Side of Science](https://www.the-scientist.com/opinion-the-dark-side-of-science-41697)*, by Heather Douglas, a philosopher of science. Are you responsible for uses of your work that you didn't intend? What if you could have foreseen them?
+* *[The Moral Character of Cryptographic Work](https://www.cs.ucdavis.edu/~rogaway/papers/moral.html)*, by Phillip Rogaway, a computer scientist. Read only the first part, about the social responsibility of scientists. Can technical work be neutral? What does he think that computer scientists should learn from the physicists?
+* *[The Implicated Scientist](https://arxiv.org/html/2604.18380)*, about the role of AI researchers in the development of weapons. What does it mean to be "implicated"? What's the strongest argument against the authors' position?
 
-- Who funds research in ML today? How might this shape which methods get developed?
-- An algorithm like MH can be used for nearly anything. Does this make the people who develop it less responsible for how it's used?
-- Is there anything you would refuse to work on? How would you know that you've reached that point?
+As a class: what would the author of each reading say to Wiener? Who would they say is responsible for how a method is used?
 
-````
+**Part 3:** Does MH have politics? Recall _[Do artifacts have politics?](https://faculty.cc.gatech.edu/~beki/cs4001/Winner.pdf)_, which you read in the chapter on the ethics of machine learning. In it, Langdon Winner distinguishes between technologies whose _design_ settles a political question (like Robert Moses' bridges), and "inherently political technologies," which seem to require particular political relationships.
+
+* Is MH inherently political? Does it matter that it's now used for medicine, climate science, and nearly every other field?
+* What argument can you make that MH would not exist, or would look different, without the hydrogen bomb? What does this say about how we choose which problems to work on?
+* How is this history similar to the history of eugenics and statistics? How is it different?
+
+**Part 4:** Today.
+
+* Who funds research in ML today? How might this shape which methods get developed?
+* An algorithm like MH can be used for nearly anything. Does this make the people who develop it less responsible for how it's used?
+* Is there anything you would refuse to work on? How would you know that you've reached that point?
+```
 
 ## What can we learn from this?
 
