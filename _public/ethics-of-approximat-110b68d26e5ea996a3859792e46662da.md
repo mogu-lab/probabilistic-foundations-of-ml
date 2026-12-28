@@ -75,7 +75,7 @@ The algorithm you implemented was introduced in 1953, in a paper called _Equatio
 
 ## What are scientists responsible for?
 
-You've read about scientists who advised against building a weapon, and were overruled. Next, you'll read about others who faced similar questions, both then and now.
+You've read about scientists who advised against building a super weapon, and were overruled. Next, you'll read about others who faced similar ethical questions, both then and now.
 
 ```{admonition} Exercise: The Responsibility of Scientists
 **Part 1:** Read, *[Inside the Company Behind the Nazi Concentration Camp Ovens](https://time.com/5371687/nazi-camp-crematorium-builders/)*, about the engineers at Topf and Sons. **Content Warning:** This article discusses the Holocaust, including references to mass murder and the disposal of victims' bodies.
@@ -91,11 +91,10 @@ You've read about scientists who advised against building a weapon, and were ove
 
 **Note:** We're comparing the *pressures* that people face and how they respond to them, not the harms they caused. Nothing in Part 2 is equivalent to the Holocaust.
 
-**Part 3:** Today.
+**Part 3:** Reflection.
 
-* Who funds research in ML today? How might this shape which methods get developed?
-* An algorithm like MH can be used for nearly anything. Does this make the people who develop it less responsible for how it's used?
-* Is there anything you would refuse to work on? How would you know that you've reached that point?
+* What motivaes people to behave unethically?
+* Where are your boundaries? Is there anything you would refuse to work on? How would you know that you've reached your boundary?
 ```
 
 ## What can we learn from this?
